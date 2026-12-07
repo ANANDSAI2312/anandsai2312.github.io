@@ -1,128 +1,1126 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Anand Sai Menta – Data Analyst</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Patrick+Hand&display=swap">
-<style>
-:root{--bg:#050505;--panel:#0d0d0d;--line:#1d1d1d;--red:#e30613;--deep:#9c0610;--tx:#f2f2f2;--mut:#a9a9a9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:Poppins,system-ui,sans-serif;line-height:1.7}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(5,5,5,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{max-width:1280px;margin:auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-weight:700;font-size:28px;letter-spacing:-1px}.logo i{color:var(--red);font-style:normal}
-nav{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:500}
-nav a.l{padding:6px 0;border-bottom:2px solid transparent}nav a.l:hover,nav a.l.on{border-color:var(--red)}
-.btn{display:inline-flex;gap:10px;align-items:center;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:14px 22px;border-radius:4px;transition:background .2s}
-.btn:hover{background:#ff1a28}
-.ghost{background:none;border:1px solid var(--red);color:var(--red);font-size:15px;padding:18px 24px;border-radius:0}
-.ghost:hover{background:var(--red);color:#fff}
-.hero{position:relative;min-height:calc(100vh - 70px);max-width:1280px;margin:auto;padding:24px 32px 0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
-.rings{position:absolute;left:50%;top:48%;width:min(900px,95vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(227,6,19,.28),transparent 62%);pointer-events:none}
-.rings::before,.rings::after{content:"";position:absolute;inset:8%;border-radius:50%;border:1px solid rgba(227,6,19,.14)}.rings::after{inset:20%}
-.hi{font-family:'Patrick Hand',cursive;font-size:40px;margin:0;position:relative;z-index:3}
-.big{position:absolute;left:0;right:0;top:12%;text-align:center;font-weight:600;font-size:clamp(90px,19vw,290px);line-height:1;letter-spacing:-.03em;color:var(--deep);margin:0;z-index:1;white-space:nowrap}
-.photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(80vh,760px);z-index:2;filter:drop-shadow(0 0 40px rgba(227,6,19,.45));-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
-.copy{position:relative;z-index:3;max-width:420px;margin-top:auto;padding-bottom:56px}
-.role{font-size:34px;font-weight:600;letter-spacing:.35em;margin:0 0 14px}
-.role+hr{width:86px;border:0;height:3px;background:var(--red);margin:0 0 24px}
-.copy p{color:#d6d6d6;margin:0 0 32px;font-size:16px}
-.skills-h{position:absolute;right:32px;bottom:48px;z-index:3;width:min(380px,40%)}
-.skills-h h3{font-weight:400;font-size:15px;letter-spacing:.15em;margin:0 0 22px;display:flex;gap:12px;align-items:center}
-.skills-h h3::before{content:"";width:22px;height:2px;background:var(--red)}
-.ic{display:flex;justify-content:space-between;font-size:12px;text-align:center}
-.ic span{display:grid;gap:8px;justify-items:center}.ic svg{width:42px;height:42px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.rail{position:absolute;left:24px;top:50%;transform:translateY(-30%);z-index:4;display:grid;gap:14px;justify-items:center}
-.rail small{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.2em;font-size:12px;color:var(--mut);margin-bottom:20px}
-.rail a{width:52px;height:52px;border:1px solid #333;border-radius:6px;display:grid;place-items:center;background:#0a0a0a}.rail a:hover{border-color:var(--red)}
-.rail svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-section.s{max-width:1100px;margin:auto;padding:100px 32px;border-top:1px solid var(--line)}
-h2{font-size:clamp(30px,4vw,46px);font-weight:600;letter-spacing:-.02em;margin:0 0 12px;line-height:1.15}
-h2::after{content:"";display:block;width:70px;height:3px;background:var(--red);margin-top:16px}
-.lead{color:var(--mut);max-width:640px;margin:20px 0 48px}
-.two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
-.stat{border:1px solid var(--line);background:var(--panel);padding:28px;border-left:3px solid var(--red)}
-.stat b{display:block;font-size:34px;font-weight:600;line-height:1.2}.stat span{color:var(--mut);font-size:14px}
-.stat+.stat{margin-top:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid var(--line);padding:28px;transition:border-color .2s}.card:hover{border-color:var(--red)}
-.card h3{margin:0 0 10px;font-size:18px;font-weight:600}.card p,.card li{color:#c4c4c4;font-size:14.5px;margin:0}
-.card ul{margin:12px 0 0;padding-left:18px;display:grid;gap:6px}
-.date{color:var(--red);font-size:13px;font-weight:600;margin-bottom:8px;display:block}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{border:1px solid #2c2c2c;padding:3px 12px;font-size:12px;color:#ddd;border-radius:99px}
-.proj .card{display:flex;flex-direction:column}
-.sub{font-size:20px;font-weight:600;margin:64px 0 24px}
-.cert a{display:inline-block;margin-top:16px;color:var(--red);font-weight:600;font-size:14px}
-.contact{text-align:center}.contact h2::after{margin:16px auto 0}.contact .lead{margin:20px auto 40px}
-.links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-footer{text-align:center;color:#666;font-size:13px;padding:32px;border-top:1px solid var(--line)}
-@media(max-width:980px){nav a.l{display:none}.rail{display:none}.skills-h{position:relative;right:auto;bottom:auto;width:100%;margin:0 0 32px}.two{grid-template-columns:1fr}
-.hero{min-height:0;padding-bottom:0}.photo{position:relative;left:auto;transform:none;display:block;margin:-40px auto 0;height:auto;width:min(78%,420px)}
-.big{top:70px;font-size:20vw}.hi{font-size:32px}.copy{max-width:none;margin-top:0;padding:0 0 32px}.role{font-size:24px}
-.hero{display:block}.hero .copy{order:2}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
-<header><div class="bar"><a class="logo" href="#home">Anand<i>.</i></a>
-<nav><a class="l on" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a class="l" href="#certifications">Certifications</a><a class="l" href="#contact">Contact</a>
-<a class="btn" href="Anand_Sai_Menta_Resume.pdf" download="Anand_Sai_Menta_Resume.pdf">DOWNLOAD CV <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a></nav></div></header>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anand Sai Menta | Data Analyst Portfolio</title>
+  <meta name="description" content="Personal portfolio of Anand Sai Menta — B.Tech IT Graduate and Data Analyst skilled in Python, SQL, Power BI, Tableau, and Excel." />
 
-<main id="home"><div class="hero">
-<div class="rings"></div>
-<p class="hi">Hi, I’m</p>
-<h1 class="big">ANAND</h1>
-<img class="photo" src="photo.webp" alt="Anand Sai Menta in a navy blazer">
-<div class="rail"><small>LET’S CONNECT</small>
-<a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9v11M4 4v.5M9 20v-7a4 4 0 0 1 8 0v7M9 9v11"/></svg></a>
-<a href="https://github.com/ANANDSAI2312" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2m12 4v-3.5a3 3 0 0 0-.8-2.3c2.8-.3 5.8-1.4 5.8-6.200A4.800 4.800 0 0 0 18.700 4 4.500 4.500 0 0 0 18.600.9S17.500.6 15 2.300a12 12 0 0 0-6 0C6.500.6 5.400.9 5.400.9A4.500 4.500 0 0 0 5.300 4 4.800 4.800 0 0 0 4 7.500c0 4.800 3 5.900 5.800 6.200A3 3 0 0 0 9 16v5" transform="translate(0 1.500)"/></svg></a>
-<a href="mailto:anandsaimenta@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div>
-<div class="copy"><h2 class="role" style="font-size:inherit"><span class="role" style="display:block">DATA ANALYST</span></h2><hr>
-<p>B.Tech graduate in Information Technology with hands-on training in data analytics. Skilled in Python, SQL, Excel, and Power BI, and focused on turning raw data into clear insights.</p>
-<a class="btn ghost" href="#projects">EXPLORE MY WORK →</a></div>
-<div class="skills-h"><h3>TECHNICAL SKILLS</h3><div class="ic">
-<span><svg viewBox="0 0 24 24"><path d="M8 3H5v6h8M16 21h3v-6h-8M9 3h4a3 3 0 0 1 3 3v6H9zM11 21H8a3 3 0 0 1-3-3v-6h7z" transform="scale(.9) translate(1.300 1.300)"/></svg>Python</span>
-<span><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.500" rx="8" ry="3"/><path d="M4 5.500v13c0 1.700 3.600 3 8 3s8-1.300 8-3v-13M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg>SQL</span>
-<span><svg viewBox="0 0 24 24"><path d="M3 3v18h18M8 17v-5M12 17V8M16 17v-8M20 17v-3"/></svg>Power BI</span>
-<span><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M9 12.500l5 5m0-5-5 5"/></svg>Excel</span></div></div>
-</div></main>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-<section class="s" id="about"><div class="two"><div>
-<h2>About me</h2>
-<p class="lead" style="margin-bottom:24px">I’m a detail-oriented Information Technology graduate from Hyderabad. I enjoy cleaning messy data, finding the patterns in it, and presenting them as dashboards that people can act on.</p>
-<p style="color:#c4c4c4;margin:0">My work covers data cleaning and validation, exploratory data analysis, statistical analysis, and dashboard development with Power BI and Tableau. I’ve completed internships in data analytics and data science, and I’m looking for a Data Analyst role where I can support data-driven decisions.</p></div>
-<div><div class="stat"><b>B.Tech, IT</b><span>Anurag Engineering College, 2022–2026</span></div>
-<div class="stat"><b>7.98 CGPA</b><span>Information Technology</span></div>
-<div class="stat"><b>2 internships</b><span>Data Analytics and Data Science</span></div></div></div>
-<h3 class="sub">Internships</h3>
-<div class="grid">
-<div class="card"><span class="date">Apr–May 2026</span><h3>Data Analytics Intern</h3><p>Bold Analytics</p><ul><li>Cleaned datasets with Python, SQL, and Excel to improve data quality.</li><li>Built Power BI and Tableau dashboards for KPIs and business trends.</li><li>Ran EDA to find patterns, trends, and anomalies.</li></ul></div>
-<div class="card"><span class="date">Jul–Sep 2024</span><h3>Data Science Intern</h3><p>Internshala</p><ul><li>Handled missing values and outliers during preprocessing.</li><li>Ran EDA to surface meaningful trends.</li><li>Built visualizations and dashboards to share findings.</li></ul></div></div></section>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-<section class="s" id="skills"><h2>Skills</h2><p class="lead">The tools I use to take data from raw to decision-ready.</p>
-<div class="grid">
-<div class="card"><h3>Programming</h3><p>Python with Pandas and NumPy, plus SQL.</p></div>
-<div class="card"><h3>Databases</h3><p>MySQL, SQL queries, and data extraction.</p></div>
-<div class="card"><h3>Visualization</h3><p>Power BI, Tableau, Excel (VBA and pivot tables), and dashboard development.</p></div>
-<div class="card"><h3>Additional</h3><p>Machine learning fundamentals, generative AI, data interpretation, and analytical problem-solving.</p></div>
-<div class="card"><h3>Working style</h3><p>Problem solving, critical thinking, communication, and project management.</p></div></div></section>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#060b16',
+              900: '#0b1120',
+              800: '#111a2e',
+              700: '#192540',
+            }
+          }
+        }
+      }
+    };
+  </script>
 
-<section class="s proj" id="projects"><h2>Projects</h2><p class="lead">Selected work, from desktop apps to analysis case studies.</p>
-<div class="grid">
-<div class="card"><span class="date">Apr 2026</span><h3>Customer Review Analysis for Restaurants</h3><p>Scraped customer reviews from dine-in restaurants and computed star-rating averages to show where service and quality could improve. Results are exported to a text file for owners, and a Tkinter app generates itemized bills.</p><div class="tags"><span>Python</span><span>Tkinter</span><span>Web scraping</span></div></div>
-<div class="card"><span class="date">Mar 2025</span><h3>Market Entry Analysis for ABG Motors in India</h3><p>Analyzed the company’s profile, leadership, and social media presence to build a data-informed job application strategy for a Data Analyst role.</p><div class="tags"><span>Data analysis</span><span>Research</span><span>Machine learning</span></div></div>
-<div class="card"><span class="date">Aug 2024</span><h3>Live Weather Desktop Notification System</h3><p>A desktop app that shows real-time temperature, humidity, and wind speed for a chosen location, using the OpenWeatherMap API and a Tkinter interface.</p><div class="tags"><span>Python</span><span>REST API</span><span>Tkinter</span></div></div></div></section>
+  <!-- Minimal Print & Custom Scrollbar Utilities -->
+  <style>
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-navy-900 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-teal-500/30 selection:text-teal-200">
 
-<section class="s" id="certifications"><h2>Certifications</h2><p class="lead">Training and certificates that back up my hands-on work.</p>
-<div class="grid">
-<div class="card cert"><h3>Data Analytics Training</h3><p>Besant Technologies</p></div>
-<div class="card cert"><h3>GenAI Powered Data Analytics</h3><p>TATA Forage</p></div>
-<div class="card cert"><h3>AI for Business Professionals</h3><p>HP Life</p></div>
-<div class="card cert"><h3>Data Analytics Internship</h3><p>Bold Analytics, 2026</p></div>
-<div class="card cert"><h3>Data Science Internship</h3><p>Internshala, 2024</p></div></div></section>
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY GLASSMORPHISM HEADER & NAVIGATION                           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/80 dark:bg-navy-900/80 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-teal-500 to-blue-600 flex items-center justify-center text-white font-mono font-bold text-sm shadow-md shadow-teal-500/20 group-hover:scale-105 transition-transform">
+            AM
+          </div>
+          <span class="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">
+            Anand<span class="text-teal-500">.</span>
+          </span>
+        </a>
 
-<section class="s contact" id="contact"><h2>Let’s work together</h2><p class="lead">I’m open to Data Analyst roles. Email me or message me on LinkedIn.</p>
-<div class="links"><a class="btn" href="mailto:anandsaimenta@gmail.com">anandsaimenta@gmail.com</a><a class="btn ghost" href="tel:+919110527320">+91 91105 27320</a><a class="btn ghost" href="https://www.linkedin.com/">LinkedIn</a></div>
-<p style="color:var(--mut);margin-top:28px">Hyderabad, Telangana, India</p></section>
-<footer>© 2026 Anand Sai Menta</footer>
-</body></html>
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium">
+          <a href="#about" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">About</a>
+          <a href="#skills" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Skills</a>
+          <a href="#internships" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Internships</a>
+          <a href="#projects" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Projects</a>
+          <a href="#education" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Education</a>
+          <a href="#certifications" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Certifications</a>
+          <a href="#contact" class="nav-link px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Action Controls: Theme Toggle, Print/PDF, Mobile Menu -->
+        <div class="flex items-center gap-2">
+          <!-- Print / Save PDF Button -->
+          <button
+            onclick="window.print()"
+            title="Print or Save Portfolio as PDF"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer"
+          >
+            <i class="fa-solid fa-file-pdf text-teal-600 dark:text-teal-400"></i>
+            <span class="hidden sm:inline">Print / Save PDF</span>
+          </button>
+
+          <!-- Dark / Light Mode Toggle -->
+          <button
+            id="themeToggle"
+            aria-label="Toggle Dark or Light Mode"
+            class="w-10 h-10 rounded-xl flex items-center justify-center bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer"
+          >
+            <i id="themeIcon" class="fa-solid fa-sun text-base"></i>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobileMenuBtn"
+            aria-label="Open Navigation Menu"
+            class="md:hidden w-10 h-10 rounded-xl flex items-center justify-center bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 cursor-pointer"
+          >
+            <i id="mobileMenuIcon" class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 px-4 pt-2 pb-4 space-y-1">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Skills</a>
+      <a href="#internships" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Internships</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
+      <a href="#education" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Education</a>
+      <a href="#certifications" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION                                                       -->
+  <!-- ===================================================================== -->
+  <main id="top">
+    <section class="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/70 dark:border-slate-800/70">
+      <!-- Subtle Decorative Background Glows -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-80 h-80 rounded-full bg-teal-500/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-20 -right-24 w-96 h-96 rounded-full bg-blue-600/10 blur-3xl"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="max-w-3xl">
+          <!-- Status / Role Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 dark:bg-teal-500/15 border border-teal-500/30 text-teal-700 dark:text-teal-300 text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+            Data Analyst | B.Tech IT Graduate
+          </div>
+
+          <!-- Full Name -->
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+            Anand Sai Menta
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="mt-4 text-lg sm:text-xl font-mono font-medium text-teal-600 dark:text-teal-400">
+            Data Analytics &bull; Python &bull; SQL &bull; Power BI &bull; Tableau
+          </p>
+
+          <!-- Location & Direct Contact Bar -->
+          <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-teal-500"></i>
+              Hyderabad, Telangana, India
+            </span>
+            <a href="mailto:anandsaimenta@gmail.com" class="inline-flex items-center gap-2 hover:text-teal-600 dark:hover:text-teal-400 transition-colors">
+              <i class="fa-solid fa-envelope text-teal-500"></i>
+              anandsaimenta@gmail.com
+            </a>
+            <a href="tel:+919110527320" class="inline-flex items-center gap-2 hover:text-teal-600 dark:hover:text-teal-400 transition-colors">
+              <i class="fa-solid fa-phone text-teal-500"></i>
+              +91 9110527320
+            </a>
+            <div class="flex items-center gap-2.5">
+              <a
+                href="https://www.linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                class="w-8 h-8 rounded-lg bg-slate-200/80 dark:bg-slate-800 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 flex items-center justify-center text-slate-700 dark:text-slate-200 transition-colors"
+              >
+                <i class="fa-brands fa-linkedin-in text-sm"></i>
+              </a>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                class="w-8 h-8 rounded-lg bg-slate-200/80 dark:bg-slate-800 hover:bg-slate-900 hover:text-white dark:hover:bg-teal-600 flex items-center justify-center text-slate-700 dark:text-slate-200 transition-colors"
+              >
+                <i class="fa-brands fa-github text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-4 no-print">
+            <a
+              href="#projects"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 hover:from-teal-600 hover:to-blue-700 text-white font-semibold text-sm sm:text-base shadow-lg shadow-teal-500/20 transition-all"
+            >
+              <span>Explore Projects</span>
+              <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white dark:bg-slate-800/90 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-white font-semibold text-sm sm:text-base border border-slate-300 dark:border-slate-700 transition-all"
+            >
+              <i class="fa-regular fa-paper-plane text-teal-500"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Stats Bar -->
+        <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-teal-600 dark:text-teal-400 font-mono">7.98</div>
+            <div class="mt-1 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">B.Tech CGPA</div>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-blue-600 dark:text-blue-400 font-mono">2</div>
+            <div class="mt-1 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">Analytics Internships</div>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-teal-600 dark:text-teal-400 font-mono">3</div>
+            <div class="mt-1 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">Data &amp; Python Projects</div>
+          </div>
+          <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <div class="text-2xl sm:text-3xl font-extrabold text-blue-600 dark:text-blue-400 font-mono">5</div>
+            <div class="mt-1 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">Verified Certificates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ABOUT ME SECTION                                                   -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-16 sm:py-20 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">About Me</h2>
+        </div>
+
+        <div class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-navy-800/70 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+          <p class="text-base sm:text-lg leading-relaxed text-slate-700 dark:text-slate-300">
+            Detail-oriented B.Tech graduate in Information Technology from <span class="font-semibold text-slate-900 dark:text-white">Anurag Engineering College</span> (2022–2026, CGPA <span class="font-mono font-semibold text-teal-600 dark:text-teal-400">7.98</span>) with practical experience in data analytics, <span class="font-medium text-slate-900 dark:text-white">Python, SQL, Excel, and Power BI</span>. Skilled in data cleaning, data validation, exploratory data analysis, statistical analysis, and dashboard development, focused on identifying trends, generating actionable insights, and supporting data-driven business decisions.
+          </p>
+
+          <!-- Core Focus Pillars -->
+          <div class="mt-6 pt-6 border-t border-slate-200/80 dark:border-slate-700/70 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Data Cleaning &amp; Validation</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Handling missing values, outliers, and SQL extraction for reliable datasets.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-chart-line"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white">EDA &amp; Statistical Analysis</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Uncovering hidden patterns, anomalies, and actionable business trends.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+              <div>
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white">BI Dashboarding</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Building executive KPI dashboards in Power BI, Tableau, and Excel.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. TECHNICAL & CORE SKILLS SECTION                                    -->
+    <!-- ===================================================================== -->
+    <section id="skills" class="py-16 sm:py-20 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Technical &amp; Core Skills</h2>
+          </div>
+
+          <!-- Interactive Skill Filter Buttons -->
+          <div id="skillFilters" class="flex flex-wrap gap-2 no-print">
+            <button data-filter="all" class="skill-filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-teal-600 text-white shadow-sm transition-all cursor-pointer">
+              All
+            </button>
+            <button data-filter="prog-db" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              Programming &amp; Databases
+            </button>
+            <button data-filter="bi-vis" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              BI &amp; Visualization
+            </button>
+            <button data-filter="analytics-ai" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              Analytics &amp; AI
+            </button>
+            <button data-filter="soft" class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              Soft Skills
+            </button>
+          </div>
+        </div>
+
+        <!-- Skills Cards Grid -->
+        <div id="skillsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Card 1: Programming Languages -->
+          <div data-category="prog-db" class="skill-card p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-all">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">Programming Languages</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Python (Pandas, NumPy)</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">SQL</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Database Management -->
+          <div data-category="prog-db" class="skill-card p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-all">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">Database Management</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">MySQL</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">SQL Queries</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Data Extraction</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Visualization -->
+          <div data-category="bi-vis" class="skill-card p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-all">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+                <i class="fa-solid fa-chart-column"></i>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">Visualization</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Power BI</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Tableau</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Excel (VBA / Pivot Tables)</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Dashboard Development</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Additional Skills -->
+          <div data-category="analytics-ai" class="skill-card p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-all">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">Additional Skills</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Machine Learning Fundamentals</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Generative AI</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Data Interpretation</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Analytical Problem-Solving</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Soft Skills -->
+          <div data-category="soft" class="skill-card p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-all md:col-span-2 lg:col-span-2">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white">Soft Skills</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Problem Solving</span>
+              <span class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Critical Thinking</span>
+              <span class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Communication</span>
+              <span class="px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">Project Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. INTERNSHIPS (EXPERIENCE) SECTION                                   -->
+    <!-- ===================================================================== -->
+    <section id="internships" class="py-16 sm:py-20 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3 mb-10">
+          <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Internships &amp; Experience</h2>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="relative border-l-2 border-teal-500/40 ml-3 sm:ml-5 space-y-8 pl-6 sm:pl-9">
+          <!-- Internship 1: Bold Analytics -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <!-- Timeline Node -->
+            <span class="absolute -left-[33px] sm:-left-[45px] top-7 w-4 h-4 rounded-full bg-teal-500 ring-4 ring-slate-50 dark:ring-navy-900"></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Data Analytics Intern</h3>
+                <p class="text-sm sm:text-base font-semibold text-teal-600 dark:text-teal-400">Bold Analytics</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                  Apr – May, 2026
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                  <i class="fa-solid fa-certificate"></i>
+                  Certificate
+                </span>
+              </div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-teal-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Analyzed and cleaned datasets using Python, SQL, and Excel to improve data quality and reporting accuracy.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-teal-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Developed interactive Power BI and Tableau dashboards to visualize KPIs, business trends, and analytical insights.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-teal-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Performed Exploratory Data Analysis (EDA) to identify patterns, trends, and data anomalies.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Internship 2: Internshala -->
+          <div class="relative p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+            <!-- Timeline Node -->
+            <span class="absolute -left-[33px] sm:-left-[45px] top-7 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-slate-50 dark:ring-navy-900"></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Data Science Intern</h3>
+                <p class="text-sm sm:text-base font-semibold text-blue-600 dark:text-blue-400">Internshala</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                  Jul – Sep, 2024
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                  <i class="fa-solid fa-certificate"></i>
+                  Certificate
+                </span>
+              </div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-blue-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Cleaned and preprocessed datasets by handling missing values and outliers to improve data quality.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-blue-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Performed Exploratory Data Analysis (EDA) to identify meaningful patterns and trends.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-blue-500 mt-1.5 text-xs shrink-0"></i>
+                <span>Created data visualizations and dashboards to communicate analytical findings effectively.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. FEATURED PROJECTS SECTION                                          -->
+    <!-- ===================================================================== -->
+    <section id="projects" class="py-16 sm:py-20 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Featured Projects</h2>
+          </div>
+
+          <!-- Project Category Filter Tags -->
+          <div id="projectFilters" class="flex flex-wrap gap-2 no-print">
+            <button data-filter="all" class="proj-filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-teal-600 text-white shadow-sm transition-all cursor-pointer">
+              All
+            </button>
+            <button data-filter="python-gui" class="proj-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              Python &amp; GUI
+            </button>
+            <button data-filter="data-ml" class="proj-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              Data Analysis &amp; ML
+            </button>
+            <button data-filter="api" class="proj-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer">
+              API Integration
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Project 1: Customer Review Analysis for Restaurants -->
+          <article data-tags="python-gui data-ml" class="project-card flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/60 hover:-translate-y-1 transition-all duration-300">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-utensils"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  Apr, 2026
+                </span>
+              </div>
+
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white leading-snug mb-2.5">
+                Customer Review Analysis for Restaurants
+              </h3>
+
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                Built a Python Tkinter GUI desktop app for dine-in itemized billing, self-scraped customer review ratings, and automated text-file quality reports.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">Python</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">Tkinter GUI</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">Web Scraping</span>
+              </div>
+            </div>
+
+            <button
+              onclick="openProjectModal(0)"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-teal-600 dark:bg-slate-800 dark:hover:bg-teal-600 text-slate-800 hover:text-white dark:text-slate-200 dark:hover:text-white text-sm font-semibold transition-colors flex items-center justify-center gap-2 cursor-pointer no-print"
+            >
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+          </article>
+
+          <!-- Project 2: Market Entry Analysis for ABG Motors in India -->
+          <article data-tags="data-ml" class="project-card flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/60 hover:-translate-y-1 transition-all duration-300">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-car-side"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  Mar, 2025
+                </span>
+              </div>
+
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white leading-snug mb-2.5">
+                Market Entry Analysis for ABG Motors in India
+              </h3>
+
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                Analyzed company profile, leadership, and social media presence to build a data-informed Data Analyst strategy grounded in predictive analytics and data visualization.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-blue-500/10 text-blue-700 dark:text-blue-300">Data Science</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-blue-500/10 text-blue-700 dark:text-blue-300">Predictive ML</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-blue-500/10 text-blue-700 dark:text-blue-300">Visualization</span>
+              </div>
+            </div>
+
+            <button
+              onclick="openProjectModal(1)"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-blue-600 dark:bg-slate-800 dark:hover:bg-blue-600 text-slate-800 hover:text-white dark:text-slate-200 dark:hover:text-white text-sm font-semibold transition-colors flex items-center justify-center gap-2 cursor-pointer no-print"
+            >
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+          </article>
+
+          <!-- Project 3: Live Weather Desktop Notification System -->
+          <article data-tags="python-gui api" class="project-card flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/60 hover:-translate-y-1 transition-all duration-300">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-11 h-11 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
+                  <i class="fa-solid fa-cloud-sun-rain"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  Aug, 2024
+                </span>
+              </div>
+
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white leading-snug mb-2.5">
+                Live Weather Desktop Notification System
+              </h3>
+
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                Developed a Python desktop application integrating the OpenWeatherMap API with an intuitive Tkinter GUI to display live temperature, humidity, and wind speed.
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mb-5">
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">Python</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">OpenWeatherMap API</span>
+                <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-teal-500/10 text-teal-700 dark:text-teal-300">Tkinter GUI</span>
+              </div>
+            </div>
+
+            <button
+              onclick="openProjectModal(2)"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-teal-600 dark:bg-slate-800 dark:hover:bg-teal-600 text-slate-800 hover:text-white dark:text-slate-200 dark:hover:text-white text-sm font-semibold transition-colors flex items-center justify-center gap-2 cursor-pointer no-print"
+            >
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. EDUCATION & ACHIEVEMENTS SECTION                                   -->
+    <!-- ===================================================================== -->
+    <section id="education" class="py-16 sm:py-20 border-b border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Education Subsection -->
+        <div class="mb-14">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Education</h2>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-500/20 to-blue-500/20 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
+                  B.Tech in Information Technology
+                </h3>
+                <p class="text-sm sm:text-base font-medium text-slate-600 dark:text-slate-300 mt-1">
+                  Anurag Engineering College
+                </p>
+                <p class="text-xs sm:text-sm font-mono text-slate-500 dark:text-slate-400 mt-1">
+                  2022 – 2026
+                </p>
+              </div>
+            </div>
+
+            <div class="sm:text-right">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-teal-500/10 border border-teal-500/30 text-teal-700 dark:text-teal-300 font-mono font-bold text-sm sm:text-base">
+                <i class="fa-solid fa-award"></i>
+                CGPA: 7.98
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements & Certifications Subsection -->
+        <div id="certifications" class="scroll-mt-24">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="w-8 h-1 rounded-full bg-blue-500"></span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Achievements &amp; Certifications</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Cert 1 -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start justify-between gap-3 hover:border-teal-500/50 transition-colors">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-chart-simple"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Data Analytics Training</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Besant Technologies</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                Certificate
+              </span>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start justify-between gap-3 hover:border-teal-500/50 transition-colors">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">GenAI Powered Data Analytics</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">TATA Forage</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                Certificate
+              </span>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start justify-between gap-3 hover:border-teal-500/50 transition-colors">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">AI for Business Professionals</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">HP Life</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                Certificate
+              </span>
+            </div>
+
+            <!-- Cert 4 -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start justify-between gap-3 hover:border-teal-500/50 transition-colors">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Data Analytics Internship</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Bold Analytics</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                Certificate
+              </span>
+            </div>
+
+            <!-- Cert 5 -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start justify-between gap-3 hover:border-teal-500/50 transition-colors">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-flask"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Data Science Internship</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Internshala</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                Certificate
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. CONTACT SECTION                                                    -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-8 h-1 rounded-full bg-teal-500"></span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Get In Touch</h2>
+        </div>
+        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-8 max-w-2xl">
+          Open to Data Analyst roles, analytics internships, and data-driven collaboration opportunities. Reach out directly or send a quick message below.
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Direct Contact Cards -->
+          <div class="lg:col-span-5 space-y-4">
+            <!-- Email Card with Copy Button -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex items-center justify-between gap-3">
+                <a href="mailto:anandsaimenta@gmail.com" class="flex items-center gap-3.5 min-w-0 group">
+                  <div class="w-11 h-11 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-envelope text-lg"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Email Address</p>
+                    <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white truncate group-hover:text-teal-500 transition-colors">
+                      anandsaimenta@gmail.com
+                    </p>
+                  </div>
+                </a>
+                <button
+                  id="copyEmailBtn"
+                  onclick="copyEmailAddress()"
+                  class="shrink-0 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-teal-600 dark:bg-slate-800 dark:hover:bg-teal-600 text-slate-700 hover:text-white dark:text-slate-200 dark:hover:text-white border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer no-print"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i>
+                  <span id="copyEmailText">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Phone Card -->
+            <a href="tel:+919110527320" class="block p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:border-teal-500/50 transition-colors group">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-phone text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Phone</p>
+                  <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white group-hover:text-blue-500 transition-colors">
+                    +91 9110527320
+                  </p>
+                </div>
+              </div>
+            </a>
+
+            <!-- Location Card -->
+            <div class="p-5 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-location-dot text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Location</p>
+                  <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white">
+                    Hyderabad, Telangana, India
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Mailto Message Composer -->
+          <div class="lg:col-span-7 p-6 sm:p-7 rounded-2xl bg-white dark:bg-navy-800/80 border border-slate-200/80 dark:border-slate-800 shadow-sm no-print">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Send a Quick Message</h3>
+            <form id="contactForm" onsubmit="handleMailtoSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="senderName" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Your Name</label>
+                  <input
+                    id="senderName"
+                    type="text"
+                    required
+                    placeholder="Enter your name"
+                    class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-navy-900 border border-slate-300 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-500"
+                  />
+                </div>
+                <div>
+                  <label for="senderSubject" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Subject</label>
+                  <input
+                    id="senderSubject"
+                    type="text"
+                    required
+                    placeholder="Data Analyst Opportunity"
+                    class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-navy-900 border border-slate-300 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-500"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="senderMessage" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Message</label>
+                <textarea
+                  id="senderMessage"
+                  rows="4"
+                  required
+                  placeholder="Write your message for Anand..."
+                  class="w-full px-4 py-2.5 rounded-xl bg-slate-50 dark:bg-navy-900 border border-slate-300 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-500"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 hover:from-teal-600 hover:to-blue-700 text-white font-semibold text-sm shadow-md shadow-teal-500/20 transition-all cursor-pointer"
+              >
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Compose Email to Anand</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-8 bg-white/50 dark:bg-navy-950/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <p>&copy; <span id="currentYear"></span> Anand Sai Menta. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:anandsaimenta@gmail.com" class="hover:text-teal-500 transition-colors">anandsaimenta@gmail.com</a>
+        <span>&bull;</span>
+        <a href="#top" class="hover:text-teal-500 transition-colors">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- PROJECT DETAILS MODAL POPUP                                           -->
+  <!-- ===================================================================== -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm no-print" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-xl rounded-2xl bg-white dark:bg-navy-800 border border-slate-200 dark:border-slate-700 shadow-2xl p-6 sm:p-8 transform transition-all">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span id="modalDate" class="inline-block px-2.5 py-1 rounded-lg text-xs font-mono font-medium bg-teal-500/10 text-teal-600 dark:text-teal-400 mb-2"></span>
+          <h3 id="modalTitle" class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug"></h3>
+        </div>
+        <button
+          onclick="closeProjectModal()"
+          aria-label="Close Modal"
+          class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 flex items-center justify-center shrink-0 cursor-pointer"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="modalTags" class="flex flex-wrap gap-2 mb-5"></div>
+
+      <ul id="modalBullets" class="space-y-3 text-sm sm:text-base text-slate-700 dark:text-slate-300 mb-6"></ul>
+
+      <div class="flex justify-end">
+        <button
+          onclick="closeProjectModal()"
+          class="px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    // Set Footer Year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // 1. Dark / Light Mode Toggle
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    function syncThemeIcon() {
+      if (htmlEl.classList.contains('dark')) {
+        themeIcon.className = 'fa-solid fa-sun text-base';
+      } else {
+        themeIcon.className = 'fa-solid fa-moon text-base';
+      }
+    }
+
+    themeToggle.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      syncThemeIcon();
+    });
+
+    // 2. Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuIcon.className = isHidden ? 'fa-solid fa-bars' : 'fa-solid fa-xmark';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuIcon.className = 'fa-solid fa-bars';
+      });
+    });
+
+    // 3. Skills Category Filter
+    const skillFilterBtns = document.querySelectorAll('.skill-filter-btn');
+    const skillCards = document.querySelectorAll('.skill-card');
+
+    skillFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        skillFilterBtns.forEach(b => {
+          b.className = 'skill-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer';
+        });
+        btn.className = 'skill-filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-teal-600 text-white shadow-sm transition-all cursor-pointer';
+
+        skillCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 4. Projects Category Filter
+    const projFilterBtns = document.querySelectorAll('.proj-filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    projFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        projFilterBtns.forEach(b => {
+          b.className = 'proj-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500 transition-all cursor-pointer';
+        });
+        btn.className = 'proj-filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-teal-600 text-white shadow-sm transition-all cursor-pointer';
+
+        projectCards.forEach(card => {
+          const tags = card.getAttribute('data-tags').split(' ');
+          if (filter === 'all' || tags.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 5. Project Details Modal Data & Handlers
+    const projectDetails = [
+      {
+        title: 'Customer Review Analysis for Restaurants',
+        date: 'Apr, 2026',
+        tags: ['Python', 'Tkinter GUI', 'Web Scraping', 'Automated Text Reporting'],
+        bullets: [
+          'Built a Python desktop application with a Tkinter GUI to generate itemized bills for dine-in restaurant orders.',
+          'Self-scraped customer review data from dine-in restaurants and computed star-rating averages to identify service and quality improvement areas.',
+          'Automated output of analysis results to a text file for restaurant owners to review.'
+        ]
+      },
+      {
+        title: 'Market Entry Analysis for ABG Motors in India',
+        date: 'Mar, 2025',
+        tags: ['Data Science', 'Data Visualization', 'Predictive ML', 'AI in Data Science'],
+        bullets: [
+          'Analyzed company profile, leadership, and social media presence to build a data-informed job application strategy for a Data Analyst role.',
+          'Applied concepts across Introduction to Data Science, Data Analysis Fundamentals, Data Visualization, Working with Data, Predictive Analytics using Machine Learning, and AI in Data Science.'
+        ]
+      },
+      {
+        title: 'Live Weather Desktop Notification System',
+        date: 'Aug, 2024',
+        tags: ['Python', 'OpenWeatherMap API', 'Tkinter GUI', 'Real-Time Data'],
+        bullets: [
+          "Developed a desktop application that provides real-time weather updates based on the user's selected location.",
+          'Integrated the OpenWeatherMap API to retrieve live weather data, including temperature, humidity, and wind speed.',
+          'Designed an intuitive Tkinter GUI for location search, weather display, and user-friendly interaction.'
+        ]
+      }
+    ];
+
+    const projectModal = document.getElementById('projectModal');
+
+    function openProjectModal(index) {
+      const proj = projectDetails[index];
+      if (!proj) return;
+
+      document.getElementById('modalDate').textContent = proj.date;
+      document.getElementById('modalTitle').textContent = proj.title;
+
+      const tagsContainer = document.getElementById('modalTags');
+      tagsContainer.innerHTML = proj.tags
+        .map(tag => `<span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200">${tag}</span>`)
+        .join('');
+
+      const bulletsContainer = document.getElementById('modalBullets');
+      bulletsContainer.innerHTML = proj.bullets
+        .map(item => `
+          <li class="flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-check text-teal-500 mt-1 text-sm shrink-0"></i>
+            <span>${item}</span>
+          </li>
+        `)
+        .join('');
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+    }
+
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !projectModal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // 6. One-Click Copy Email (iFrame-safe fallback)
+    function copyEmailAddress() {
+      const email = 'anandsaimenta@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const copyText = document.getElementById('copyEmailText');
+      copyText.textContent = 'Copied!';
+      setTimeout(() => {
+        copyText.textContent = 'Copy';
+      }, 2000);
+    }
+
+    // 7. Mailto Form Composer
+    function handleMailtoSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const subject = document.getElementById('senderSubject').value.trim();
+      const message = document.getElementById('senderMessage').value.trim();
+
+      const mailtoBody = `Hi Anand,\n\n${message}\n\nBest regards,\n${name}`;
+      const mailtoUrl = `mailto:anandsaimenta@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>
